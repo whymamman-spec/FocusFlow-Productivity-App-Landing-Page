@@ -1,4 +1,5 @@
 /* Reset*/
+
 *{
     margin: 0;
     padding: 0;
@@ -36,6 +37,7 @@ ul{
 }
 
 /* Navigation*/
+
 .navbar{
     background: white;
     position: sticky;
@@ -85,6 +87,7 @@ ul{
 }
 
 /* Style the hero section*/
+
 .hero{
     padding: 6rem 0;
     background: linear-gradient(to bottom, #F8FAFC, #EEF2FF);
@@ -143,6 +146,7 @@ ul{
 }
 
 /* Stlyle the features section*/
+
 .section-title{
     text-align: center;
     margin-bottom: 4rem;
@@ -194,6 +198,7 @@ ul{
 }
 
 /* Style how it works section*/
+
 .how-it-works{
     padding: 6rem 0;
 }
@@ -228,6 +233,7 @@ ul{
 }
 
 /* Style testimonials section*/
+
 .testimonials{
     padding: 6rem 0;
     background: white;
@@ -255,6 +261,7 @@ ul{
 }
 
 /* Style CTA section*/
+
 .cta{
     padding: 6rem 0;
 }
@@ -278,6 +285,7 @@ ul{
 }
 
 /* Style the footer*/
+
 footer{
     background: #1E293B;
     color: white;
@@ -301,12 +309,12 @@ footer{
     gap: 2rem;
 }
 
-.footer-links #{
+.footer-links {
     color: white;
     transition: 0.3s;
 }
 
-.footer-links #:hover{
+.footer-links :hover{
     color: #8B5CF6;
 }
 
@@ -317,6 +325,7 @@ footer{
 }
 
 /* Responsive design*/
+
 @media (max-width: 768px){
     .nav-container{
         flex-direction: column;
