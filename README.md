@@ -161,7 +161,6 @@ The following enhancements are planned for future versions:
 - Real dashboard illustrations
 - Mobile hamburger menu
 - Dark mode support
-- Deployment with GitHub Pages
 
 ---
 
