@@ -161,7 +161,6 @@ The following enhancements are planned for future versions:
 - Real dashboard illustrations
 - Mobile hamburger menu
 - Dark mode support
-- Deployment with GitHub Pages
 
 ---
 
@@ -175,4 +174,4 @@ Aspiring Frontend Developer | Data Analyst | Virtual Assistant
 
 ## Acknowledgements
 
-This project was developed as part of the **3MTT Software Development Programme** to strengthen foundational frontend development skills using HTML and CSS.# FocusFlow-Productivity-App-Landing-Page
+This project was developed as part of the **3MTT NextGen Software Development Programme** to strengthen foundational frontend development skills using HTML and CSS.# FocusFlow-Productivity-App-Landing-Page
